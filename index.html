@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Relevé de notes – VARNIER Baptiste</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #f0f4f8;
+    color: #1e293b;
+    padding: 32px 20px 60px;
+    min-height: 100vh;
+  }
+
+  /* ── Page header ── */
+  .page-header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .page-header h1 {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: #1B2A4A;
+    letter-spacing: -0.3px;
+  }
+  .page-header p {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-top: 4px;
+  }
+
+  /* ── Semester separator ── */
+  .semester-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1B2A4A;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 36px 0 14px;
+    padding-left: 14px;
+    border-left: 4px solid #3A7BD5;
+  }
+
+  /* ── UE Card ── */
+  .ue-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    margin-bottom: 18px;
+  }
+
+  /* ── UE Header ── */
+  .ue-header {
+    background: linear-gradient(135deg, #2196C9 0%, #1a7ab5 100%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 20px;
+    gap: 12px;
+  }
+  .ue-title {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.3;
+  }
+  .ue-stats {
+    text-align: right;
+    flex-shrink: 0;
+    font-size: 0.78rem;
+    color: rgba(255,255,255,0.92);
+    line-height: 1.6;
+  }
+  .ue-stats .moyenne {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #fff;
+  }
+
+  /* ── Row table ── */
+  .ue-body {
+    padding: 0;
+  }
+  .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 9px 20px;
+    border-bottom: 1px solid #f1f5f9;
+    transition: background 0.15s;
+  }
+  .row:last-child { border-bottom: none; }
+  .row:hover { background: #f8fafc; }
+  .row.highlight {
+    background: #fff0f8;
+    border-left: 3px solid #e91e8c;
+  }
+  .row-name {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #334155;
+  }
+  .row-right {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .row-note {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #1B2A4A;
+    min-width: 38px;
+    text-align: right;
+  }
+  .row-note.absent { color: #94a3b8; }
+  .row-coef {
+    font-size: 0.75rem;
+    color: #64748b;
+    background: #f1f5f9;
+    border-radius: 20px;
+    padding: 2px 8px;
+    min-width: 64px;
+    text-align: center;
+    font-weight: 500;
+  }
+
+  /* ── Grid layout ── */
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 24px;
+  }
+
+  @media (max-width: 800px) {
+    .grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page-header">
+  <h1>Relevé de notes – VARNIER Baptiste</h1>
+  <p>BUT Mesures Physiques · Parcours Techniques d'instrumentation · IUT Nord Franche-Comté</p>
+</div>
+
+<!-- ══════════════════════════════════════════════ SEMESTRE 1 -->
+<div class="semester-title">Semestre 1</div>
+<div class="grid">
+
+  <!-- UE1.1 -->
+  <div class="ue-card">
+    <div class="ue-header">
+      <div class="ue-title">UE1.1 – Mener une campagne de mesures</div>
+      <div class="ue-stats">
+        <div class="moyenne">Moyenne : 11.06</div>
+        <div>Rang : 27 / 45</div>
+        <div>Bonus : 00.00 · Malus : 00.00</div>
+      </div>
+    </div>
+    <div class="ue-body">
+      <div class="row"><span class="row-name">R1.01 – ANGLAIS1</span><div class="row-right"><span class="row-note">14.60</span><span class="row-coef">Coef. 4</span></div></div>
+      <div class="row"><span class="row-name">R1.02 – COM1</span><div class="row-right"><span class="row-note">07.24</span><span class="row-coef">Coef. 3</span></div></div>
+      <div class="row"><span class="row-name">R1.03 – PPP1</span><div class="row-right"><span class="row-note">17.17</span><span class="row-coef">Coef. 1</span></div></div>
+      <div class="row"><span class="row-name">R1.04 – MATH1</span><div class="row-right"><span class="row-note">07.00</span><span class="row-coef">Coef. 7</span></div></div>
+      <div class="row"><span class="row-name">R1.06 – ELECT1</span><div class="row-right"><span class="row-note">08.75</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">R1.07 – INFO1</span><div class="row-right"><span class="row-note">15.50</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">R1.10 – THERMO1</span><div class="row-right"><span class="row-note">08.17</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">S1.01 – TABLEUR</span><div class="row-right"><span class="row-note">08.50</span><span class="row-coef">Coef. 15</span></div></div>
+      <div class="row"><span class="row-name">S1.02 – DAO</span><div class="row-right"><span class="row-note">17.25</span><span class="row-coef">Coef. 10</span></div></div>
+    </div>
+  </div>
+
+  <!-- UE1.2 -->
+  <div class="ue-card">
+    <div class="ue-header">
+      <div class="ue-title">UE1.2 – Déployer la métrologie et la démarche qualité</div>
+      <div class="ue-stats">
+        <div class="moyenne">Moyenne : 11.97</div>
+        <div>Rang : 36 / 45</div>
+        <div>Bonus : 00.00 · Malus : 00.00</div>
+      </div>
+    </div>
+    <div class="ue-body">
+      <div class="row"><span class="row-name">R1.01 – ANGLAIS1</span><div class="row-right"><span class="row-note">14.60</span><span class="row-coef">Coef. 4</span></div></div>
+      <div class="row"><span class="row-name">R1.02 – COM1</span><div class="row-right"><span class="row-note">07.24</span><span class="row-coef">Coef. 3</span></div></div>
+      <div class="row"><span class="row-name">R1.03 – PPP1</span><div class="row-right"><span class="row-note">17.17</span><span class="row-coef">Coef. 1</span></div></div>
+      <div class="row"><span class="row-name">R1.04 – MATH1</span><div class="row-right"><span class="row-note">07.00</span><span class="row-coef">Coef. 7</span></div></div>
+      <div class="row"><span class="row-name">R1.05 – METRO1</span><div class="row-right"><span class="row-note">12.33</span><span class="row-coef">Coef. 10</span></div></div>
+      <div class="row"><span class="row-name">S1.03 – METRO1</span><div class="row-right"><span class="row-note">13.45</span><span class="row-coef">Coef. 20</span></div></div>
+    </div>
+  </div>
+
+  <!-- UE1.3 -->
+  <div class="ue-card">
+    <div class="ue-header">
+      <div class="ue-title">UE1.3 – Mettre en oeuvre une chaîne de mesure et d'instrumentation</div>
+      <div class="ue-stats">
+        <div class="moyenne">Moyenne : 10.83</div>
+        <div>Rang : 23 / 45</div>
+        <div>Bonus : 00.00 · Malus : 00.00</div>
+      </div>
+    </div>
+    <div class="ue-body">
+      <div class="row"><span class="row-name">R1.01 – ANGLAIS1</span><div class="row-right"><span class="row-note">14.60</span><span class="row-coef">Coef. 4</span></div></div>
+      <div class="row"><span class="row-name">R1.02 – COM1</span><div class="row-right"><span class="row-note">07.24</span><span class="row-coef">Coef. 3</span></div></div>
+      <div class="row"><span class="row-name">R1.03 – PPP1</span><div class="row-right"><span class="row-note">17.17</span><span class="row-coef">Coef. 1</span></div></div>
+      <div class="row"><span class="row-name">R1.04 – MATH1</span><div class="row-right"><span class="row-note">07.00</span><span class="row-coef">Coef. 7</span></div></div>
+      <div class="row"><span class="row-name">R1.06 – ELECT1</span><div class="row-right"><span class="row-note">08.75</span><span class="row-coef">Coef. 15</span></div></div>
+      <div class="row"><span class="row-name">R1.07 – INFO1</span><div class="row-right"><span class="row-note">15.50</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">S1.04 – ELECT1</span><div class="row-right"><span class="row-note">08.50</span><span class="row-coef">Coef. 15</span></div></div>
+      <div class="row"><span class="row-name">S1.05 – INFO1</span><div class="row-right"><span class="row-note">14.75</span><span class="row-coef">Coef. 5</span></div></div>
+    </div>
+  </div>
+
+  <!-- UE1.4 -->
+  <div class="ue-card">
+    <div class="ue-header">
+      <div class="ue-title">UE1.4 – Caractériser des grandeurs physiques, chimiques et les propriétés d'un matériau</div>
+      <div class="ue-stats">
+        <div class="moyenne">Moyenne : 12.13</div>
+        <div>Rang : 22 / 45</div>
+        <div>Bonus : 00.00 · Malus : 00.00</div>
+      </div>
+    </div>
+    <div class="ue-body">
+      <div class="row"><span class="row-name">R1.01 – ANGLAIS1</span><div class="row-right"><span class="row-note">14.60</span><span class="row-coef">Coef. 4</span></div></div>
+      <div class="row"><span class="row-name">R1.02 – COM1</span><div class="row-right"><span class="row-note">07.24</span><span class="row-coef">Coef. 3</span></div></div>
+      <div class="row"><span class="row-name">R1.03 – PPP1</span><div class="row-right"><span class="row-note">17.17</span><span class="row-coef">Coef. 1</span></div></div>
+      <div class="row"><span class="row-name">R1.04 – MATH1</span><div class="row-right"><span class="row-note">07.00</span><span class="row-coef">Coef. 7</span></div></div>
+      <div class="row"><span class="row-name">R1.08 – CHIMIE1</span><div class="row-right"><span class="row-note">09.62</span><span class="row-coef">Coef. 10</span></div></div>
+      <div class="row"><span class="row-name">R1.09 – CHIMIE2</span><div class="row-right"><span class="row-note">05.20</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">R1.10 – THERMO1</span><div class="row-right"><span class="row-note">08.17</span><span class="row-coef">Coef. 10</span></div></div>
+      <div class="row"><span class="row-name">S1.06 – CHIMIE2</span><div class="row-right"><span class="row-note">20.00</span><span class="row-coef">Coef. 15</span></div></div>
+      <div class="row"><span class="row-name">S1.07 – THERMO1</span><div class="row-right"><span class="row-note">13.25</span><span class="row-coef">Coef. 10</span></div></div>
+    </div>
+  </div>
+
+  <!-- UE1.5 -->
+  <div class="ue-card">
+    <div class="ue-header">
+      <div class="ue-title">UE1.5 – Définir un cahier des charges de mesures dans une démarche environnementale</div>
+      <div class="ue-stats">
+        <div class="moyenne">Moyenne : 09.89</div>
+        <div>Rang : 36 / 45</div>
+        <div>Bonus : 00.00 · Malus : 00.00</div>
+      </div>
+    </div>
+    <div class="ue-body">
+      <div class="row"><span class="row-name">R1.01 – ANGLAIS1</span><div class="row-right"><span class="row-note">14.60</span><span class="row-coef">Coef. 4</span></div></div>
+      <div class="row"><span class="row-name">R1.02 – COM1</span><div class="row-right"><span class="row-note">07.24</span><span class="row-coef">Coef. 3</span></div></div>
+      <div class="row"><span class="row-name">R1.03 – PPP1</span><div class="row-right"><span class="row-note">17.17</span><span class="row-coef">Coef. 1</span></div></div>
+      <div class="row"><span class="row-name">R1.04 – MATH1</span><div class="row-right"><span class="row-note">07.00</span><span class="row-coef">Coef. 7</span></div></div>
+      <div class="row"><span class="row-name">R1.08 – CHIMIE1</span><div class="row-right"><span class="row-note">09.62</span><span class="row-coef">Coef. 7.5</span></div></div>
+      <div class="row"><span class="row-name">R1.09 – CHIMIE2</span><div class="row-right"><span class="row-note">05.20</span><span class="row-coef">Coef. 7.5</span></div></div>
+      <div class="row"><span class="row-name">R1.10 – THERMO1</span><div class="row-right"><span class="row-note">08.17</span><span class="row-coef">Coef. 9</span></div></div>
+      <div class="row"><span class="row-name">S1.08 – PT1</span><div class="row-right"><span class="row-note">12.00</span><span class="row-coef">Coef. 26</span></div></div>
+    </div>
+  </div>
+
+</div><!-- /grid S1 -->
+
+<!-- ══════════════════════════════════════════════ SEMESTRE 2 -->
+<div class="semester-title">Semestre 2</div>
+<div class="grid">
+
+  <!-- UE2.1 -->
+  <div class="ue-card">
+    <div class="ue-header">
+      <div class="ue-title">UE2.1 – Mener une campagne de mesures</div>
+      <div class="ue-stats">
+        <div class="moyenne">Moyenne : 10.17</div>
+        <div>Rang : 29 / 46</div>
+        <div>Bonus : 00.00 · Malus : 00.00</div>
+      </div>
+    </div>
+    <div class="ue-body">
+      <div class="row"><span class="row-name">R2.01 – ANGLAIS2</span><div class="row-right"><span class="row-note">14.36</span><span class="row-coef">Coef. 3</span></div></div>
+      <div class="row"><span class="row-name">R2.02 – COM2</span><div class="row-right"><span class="row-note">12.95</span><span class="row-coef">Coef. 3</span></div></div>
+      <div class="row"><span class="row-name">R2.03 – PPP2</span><div class="row-right"><span class="row-note absent">~</span><span class="row-coef">Coef. 1</span></div></div>
+      <div class="row"><span class="row-name">R2.04 – MATH2</span><div class="row-right"><span class="row-note absent">~</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">R2.05 – MECA1</span><div class="row-right"><span class="row-note">06.50</span><span class="row-coef">Coef. 7.5</span></div></div>
+      <div class="row"><span class="row-name">R2.06 – OPTIQUE1</span><div class="row-right"><span class="row-note">07.50</span><span class="row-coef">Coef. 7.5</span></div></div>
+      <div class="row"><span class="row-name">R2.09 – MTX1</span><div class="row-right"><span class="row-note">06.25</span><span class="row-coef">Coef. 2.5</span></div></div>
+      <div class="row"><span class="row-name">R2.10 – MTX2</span><div class="row-right"><span class="row-note">04.90</span><span class="row-coef">Coef. 2.5</span></div></div>
+      <div class="row"><span class="row-name">R2.12 – THERMO2</span><div class="row-right"><span class="row-note">07.00</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">S2.01 – MECA1</span><div class="row-right"><span class="row-note">12.67</span><span class="row-coef">Coef. 15</span></div></div>
+      <div class="row"><span class="row-name">S2.02 – OPTIQUE1</span><div class="row-right"><span class="row-note">12.00</span><span class="row-coef">Coef. 10</span></div></div>
+      <div class="row"><span class="row-name">S2.09 – PT2</span><div class="row-right"><span class="row-note">13.75</span><span class="row-coef">Coef. 7.5</span></div></div>
+      <div class="row"><span class="row-name">S2.10 – PF1</span><div class="row-right"><span class="row-note absent">~</span><span class="row-coef">Coef. 0.5</span></div></div>
+    </div>
+  </div>
+
+  <!-- UE2.2 -->
+  <div class="ue-card">
+    <div class="ue-header">
+      <div class="ue-title">UE2.2 – Déployer la métrologie et la démarche qualité</div>
+      <div class="ue-stats">
+        <div class="moyenne">Moyenne : 10.07</div>
+        <div>Rang : 34 / 46</div>
+        <div>Bonus : 00.00 · Malus : 00.00</div>
+      </div>
+    </div>
+    <div class="ue-body">
+      <div class="row"><span class="row-name">R2.01 – ANGLAIS2</span><div class="row-right"><span class="row-note">14.36</span><span class="row-coef">Coef. 3</span></div></div>
+      <div class="row"><span class="row-name">R2.02 – COM2</span><div class="row-right"><span class="row-note">12.95</span><span class="row-coef">Coef. 3</span></div></div>
+      <div class="row"><span class="row-name">R2.03 – PPP2</span><div class="row-right"><span class="row-note absent">~</span><span class="row-coef">Coef. 1</span></div></div>
+      <div class="row"><span class="row-name">R2.04 – MATH2</span><div class="row-right"><span class="row-note absent">~</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">R2.05 – MECA1</span><div class="row-right"><span class="row-note">06.50</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">R2.06 – OPTIQUE1</span><div class="row-right"><span class="row-note">07.50</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">R2.12 – THERMO2</span><div class="row-right"><span class="row-note">07.00</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">S2.03 – METRO TRANS</span><div class="row-right"><span class="row-note">11.03</span><span class="row-coef">Coef. 15</span></div></div>
+      <div class="row"><span class="row-name">S2.09 – PT2</span><div class="row-right"><span class="row-note">13.75</span><span class="row-coef">Coef. 7.5</span></div></div>
+      <div class="row"><span class="row-name">S2.10 – PF1</span><div class="row-right"><span class="row-note absent">~</span><span class="row-coef">Coef. 0.5</span></div></div>
+    </div>
+  </div>
+
+  <!-- UE2.3 -->
+  <div class="ue-card">
+    <div class="ue-header">
+      <div class="ue-title">UE2.3 – Mettre en oeuvre une chaîne de mesure et d'instrumentation</div>
+      <div class="ue-stats">
+        <div class="moyenne">Moyenne : 11.83</div>
+        <div>Rang : 17 / 46</div>
+        <div>Bonus : 00.00 · Malus : 00.00</div>
+      </div>
+    </div>
+    <div class="ue-body">
+      <div class="row"><span class="row-name">R2.01 – ANGLAIS2</span><div class="row-right"><span class="row-note">14.36</span><span class="row-coef">Coef. 3</span></div></div>
+      <div class="row"><span class="row-name">R2.02 – COM2</span><div class="row-right"><span class="row-note">12.95</span><span class="row-coef">Coef. 3</span></div></div>
+      <div class="row highlight"><span class="row-name">R2.03 – PPP2</span><div class="row-right"><span class="row-note absent">~</span><span class="row-coef">Coef. 1</span></div></div>
+      <div class="row"><span class="row-name">R2.04 – MATH2</span><div class="row-right"><span class="row-note">06.50</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">R2.07 – ELECTRONIQUE</span><div class="row-right"><span class="row-note">10.67</span><span class="row-coef">Coef. 12.5</span></div></div>
+      <div class="row"><span class="row-name">R2.08 – INFO INSTRU</span><div class="row-right"><span class="row-note">12.00</span><span class="row-coef">Coef. 12.5</span></div></div>
+      <div class="row"><span class="row-name">S2.04 – ELECTRONIQUE</span><div class="row-right"><span class="row-note">09.00</span><span class="row-coef">Coef. 10</span></div></div>
+      <div class="row"><span class="row-name">S2.05 – INFO INSTRU</span><div class="row-right"><span class="row-note">16.00</span><span class="row-coef">Coef. 10</span></div></div>
+      <div class="row"><span class="row-name">S2.09 – PT2</span><div class="row-right"><span class="row-note">13.75</span><span class="row-coef">Coef. 7.5</span></div></div>
+      <div class="row"><span class="row-name">S2.10 – PF1</span><div class="row-right"><span class="row-note absent">~</span><span class="row-coef">Coef. 0.5</span></div></div>
+    </div>
+  </div>
+
+  <!-- UE2.4 -->
+  <div class="ue-card">
+    <div class="ue-header">
+      <div class="ue-title">UE2.4 – Caractériser des grandeurs physiques, chimiques et les propriétés d'un matériau</div>
+      <div class="ue-stats">
+        <div class="moyenne">Moyenne : 10.68</div>
+        <div>Rang : 33 / 46</div>
+        <div>Bonus : 00.00 · Malus : 00.00</div>
+      </div>
+    </div>
+    <div class="ue-body">
+      <div class="row"><span class="row-name">R2.01 – ANGLAIS2</span><div class="row-right"><span class="row-note">14.36</span><span class="row-coef">Coef. 3</span></div></div>
+      <div class="row"><span class="row-name">R2.02 – COM2</span><div class="row-right"><span class="row-note">12.95</span><span class="row-coef">Coef. 3</span></div></div>
+      <div class="row"><span class="row-name">R2.03 – PPP2</span><div class="row-right"><span class="row-note absent">~</span><span class="row-coef">Coef. 1</span></div></div>
+      <div class="row"><span class="row-name">R2.04 – MATH2</span><div class="row-right"><span class="row-note">06.50</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">R2.09 – MTX1</span><div class="row-right"><span class="row-note">06.25</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">R2.10 – MTX2</span><div class="row-right"><span class="row-note">04.90</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">R2.11 – CHIMIE3</span><div class="row-right"><span class="row-note">06.80</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">S2.06 – MATERIAUX</span><div class="row-right"><span class="row-note">14.50</span><span class="row-coef">Coef. 17.5</span></div></div>
+      <div class="row"><span class="row-name">S2.07 – CHIMIE3</span><div class="row-right"><span class="row-note">08.50</span><span class="row-coef">Coef. 7.5</span></div></div>
+      <div class="row"><span class="row-name">S2.09 – PT2</span><div class="row-right"><span class="row-note">13.75</span><span class="row-coef">Coef. 7.5</span></div></div>
+      <div class="row"><span class="row-name">S2.10 – PF1</span><div class="row-right"><span class="row-note absent">~</span><span class="row-coef">Coef. 0.5</span></div></div>
+    </div>
+  </div>
+
+  <!-- UE2.5 -->
+  <div class="ue-card">
+    <div class="ue-header">
+      <div class="ue-title">UE2.5 – Définir un cahier des charges de mesures dans une démarche environnementale</div>
+      <div class="ue-stats">
+        <div class="moyenne">Moyenne : 09.93</div>
+        <div>Rang : 34 / 46</div>
+        <div>Bonus : 00.00 · Malus : 00.00</div>
+      </div>
+    </div>
+    <div class="ue-body">
+      <div class="row"><span class="row-name">R2.01 – ANGLAIS2</span><div class="row-right"><span class="row-note">14.36</span><span class="row-coef">Coef. 3</span></div></div>
+      <div class="row"><span class="row-name">R2.02 – COM2</span><div class="row-right"><span class="row-note">12.95</span><span class="row-coef">Coef. 3</span></div></div>
+      <div class="row"><span class="row-name">R2.03 – PPP2</span><div class="row-right"><span class="row-note absent">~</span><span class="row-coef">Coef. 1</span></div></div>
+      <div class="row"><span class="row-name">R2.04 – MATH2</span><div class="row-right"><span class="row-note">06.50</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">R2.09 – MTX1</span><div class="row-right"><span class="row-note">06.25</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">R2.10 – MTX2</span><div class="row-right"><span class="row-note">04.90</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">R2.11 – CHIMIE3</span><div class="row-right"><span class="row-note">06.80</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">R2.12 – THERMO2</span><div class="row-right"><span class="row-note">07.00</span><span class="row-coef">Coef. 5</span></div></div>
+      <div class="row"><span class="row-name">S2.08 – THERMO2</span><div class="row-right"><span class="row-note">12.60</span><span class="row-coef">Coef. 15</span></div></div>
+      <div class="row"><span class="row-name">S2.09 – PT2</span><div class="row-right"><span class="row-note">13.75</span><span class="row-coef">Coef. 7.5</span></div></div>
+      <div class="row"><span class="row-name">S2.10 – PF1</span><div class="row-right"><span class="row-note absent">~</span><span class="row-coef">Coef. 0.5</span></div></div>
+    </div>
+  </div>
+
+</div><!-- /grid S2 -->
+</body>
+</html>
